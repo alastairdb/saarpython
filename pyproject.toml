@@ -1,0 +1,24 @@
+[project]
+name = "demo-app"
+version = "0.1.0"
+dependencies = [
+  "numpy"
+]
+
+[project.scripts]
+demo-app = "demo_app.main:main"
+
+[tool.uv.workspace]
+members = [
+    ".",
+    ".",
+]
+
+[tool.uv.sources]
+demo-app = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "demo-app",
+]
+
